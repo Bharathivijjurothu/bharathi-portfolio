@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 760" fill="none">
+  <defs>
+    <linearGradient id="skyBase" x1="720" y1="0" x2="720" y2="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e8dfd5"/>
+      <stop offset="38%" stop-color="#f0dcc8"/>
+      <stop offset="68%" stop-color="#f2c6a0"/>
+      <stop offset="100%" stop-color="#f2f0eb"/>
+    </linearGradient>
+    <radialGradient id="goldenSun" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 320) rotate(90) scale(340 520)">
+      <stop offset="0%" stop-color="#fff4e0" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#f4c298" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#f2f0eb" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lilacHorizon" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(320 220) rotate(35) scale(460 320)">
+      <stop offset="0%" stop-color="#d4c7ff" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#d4c7ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="wineShadow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1180 560) rotate(140) scale(420 280)">
+      <stop offset="0%" stop-color="#421d24" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#421d24" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1440" height="760" fill="url(#skyBase)"/>
+  <rect width="1440" height="760" fill="url(#goldenSun)"/>
+  <rect width="1440" height="760" fill="url(#lilacHorizon)"/>
+  <rect width="1440" height="760" fill="url(#wineShadow)"/>
+
+  <!-- Layered golden-hour horizon silhouettes -->
+  <path d="M0 590C240 535 480 570 740 545C1020 518 1240 545 1440 515V760H0V590Z" fill="#e6d7cb" fill-opacity="0.55"/>
+  <path d="M0 645C310 605 620 640 940 612C1160 592 1320 615 1440 605V760H0V645Z" fill="#f2f0eb"/>
+</svg>

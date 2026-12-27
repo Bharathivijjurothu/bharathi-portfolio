@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#45192f"/>
+  <rect x="28" y="28" width="584" height="344" rx="4" fill="#ffffff" stroke="#e5e7eb"/>
+  <line x1="28" y1="72" x2="612" y2="72" stroke="#e5e7eb"/>
+  <circle cx="52" cy="50" r="5" fill="#222834"/>
+  <circle cx="68" cy="50" r="5" fill="#cd74dd"/>
+  <text x="320" y="54" text-anchor="middle" fill="#677084" font-family="Inter, sans-serif" font-size="11">hidden andhra · destination guide</text>
+
+  <rect x="52" y="96" width="276" height="252" rx="4" fill="#f5f6f9" stroke="#e5e7eb"/>
+  <circle cx="268" cy="146" r="22" fill="#ff5a5e"/>
+  <path d="M52 246 C118 190 176 186 226 222 C266 250 298 208 328 228 V280 H52 Z" fill="#222834"/>
+  <text x="72" y="318" fill="#14171f" font-family="Inter, sans-serif" font-weight="600" font-size="18">Araku &amp; Coast</text>
+
+  <rect x="348" y="96" width="240" height="118" rx="4" fill="#ddd8ff"/>
+  <text x="370" y="138" fill="#14171f" font-family="Inter, sans-serif" font-weight="600" font-size="15">Heritage Sites</text>
+  <text x="370" y="160" fill="#373f51" font-family="Inter, sans-serif" font-size="12">Curated regional travel</text>
+
+  <rect x="348" y="230" width="240" height="118" rx="4" fill="#f0fb96"/>
+  <text x="370" y="272" fill="#14171f" font-family="Inter, sans-serif" font-weight="600" font-size="15">Coastal Trails</text>
+  <text x="370" y="294" fill="#373f51" font-family="Inter, sans-serif" font-size="12">Responsive editorial layout</text>
+</svg>

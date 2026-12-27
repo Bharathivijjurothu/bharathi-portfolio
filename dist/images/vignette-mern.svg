@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  <rect width="240" height="240" fill="#808080"/>
+  <circle cx="120" cy="120" r="118" fill="#c4c3b6"/>
+  <!-- Classical amphora / layered vessel study -->
+  <path d="M98 62 H142 L134 86 C154 100 158 138 136 168 L142 184 H98 L104 168 C82 138 86 100 106 86 Z" fill="#e7e5e4" stroke="#000000" stroke-width="1.2"/>
+  <path d="M104 88 C80 94 78 122 94 134" stroke="#000000" stroke-width="1.2" fill="none"/>
+  <path d="M136 88 C160 94 162 122 146 134" stroke="#000000" stroke-width="1.2" fill="none"/>
+  <line x1="92" y1="122" x2="148" y2="122" stroke="#595855" stroke-width="0.9"/>
+  <line x1="94" y1="138" x2="146" y2="138" stroke="#595855" stroke-width="0.9"/>
+</svg>
