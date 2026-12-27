@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Building2, Calendar, Cpu, GraduationCap } from 'lucide-react';
+import { Building2, Calendar, GraduationCap } from 'lucide-react';
 import { educationData } from '../data/portfolioData';
 import SectionHeader from './SectionHeader';
 
@@ -11,7 +11,7 @@ export default function Education() {
         <SectionHeader
           eyebrow="06 · Academic Background"
           title={educationData.heading}
-          subtitle="Computer Science & Engineering foundation with specialization in Artificial Intelligence & Machine Learning."
+          subtitle="Computer Science & Engineering foundation."
         />
 
         <motion.div
@@ -34,20 +34,12 @@ export default function Education() {
               <div className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-2 font-gt-m text-[14px] text-[#677084]">
                 <span className="inline-flex items-center gap-2 text-[#14171f]">
                   <Building2 className="w-4 h-4 text-[#677084]" strokeWidth={1.5} />
-                  <span>{educationData.institution}</span>
+                  <span>JNTUGV</span>
                 </span>
                 <span className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-[32px] bg-[#f5f6f9] border border-[#e5e7eb] text-[12px] font-medium text-[#373f51]">
                   <Calendar className="w-3.5 h-3.5 text-[#677084]" strokeWidth={1.5} />
-                  <span>{educationData.graduationYear}</span>
+                  <span>2022-2026</span>
                 </span>
-              </div>
-
-              <div className="mt-4 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-[32px] bg-[#f5f6f9] border border-[#e5e7eb]">
-                <Cpu className="w-4 h-4 text-[#14171f] shrink-0" strokeWidth={1.5} />
-                <p className="font-gt-m text-[13px] text-[#14171f]">
-                  <span className="text-[#677084]">Specialization: </span>
-                  <span className="font-medium">{educationData.specialization}</span>
-                </p>
               </div>
             </div>
           </div>
